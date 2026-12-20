@@ -1,4 +1,4 @@
-# BD Strangers
+# Ochena Adda
 
 A starter anonymous one-to-one text chat app using Node.js, Express and Socket.IO.
 
@@ -12,7 +12,7 @@ A starter anonymous one-to-one text chat app using Node.js, Express and Socket.I
 
 ## Deploy free for a prototype
 
-1. Create a GitHub account and a new repository named `bd-strangers`.
+1. Create a GitHub account and a new repository named `ochena-adda`.
 2. Upload all files in this folder to the repository (keep `public` as a folder).
 3. Create a Render account at https://render.com/
 4. Choose **New + → Web Service**, connect the GitHub repository.
