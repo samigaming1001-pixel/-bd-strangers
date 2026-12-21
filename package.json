@@ -2,7 +2,7 @@
   "name": "ochena-adda",
   "version": "1.0.0",
   "private": true,
-  "description": "Anonymous one-to-one text chat starter",
+  "description": "Bangladesh Random Stranger Chat",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
   "dependencies": {
