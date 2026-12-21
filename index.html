@@ -4,18 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#090d18" />
-  <title>Ochena Adda — Two Strangers. One Chat.</title>
+  <meta name="description" content="Ochena Adda — Anonymous chat in Bangladesh. Two strangers, one chat." />
+  <title>Ochena Adda – Two Strangers. One Chat.</title>
   <link rel="stylesheet" href="/style.css" />
-<link rel="icon" type="image/jpeg" href="/1797803673037.jpg" />
-
+  <link rel="icon" type="image/png" href="/ochena-adda-logo.png" />
 </head>
 <body>
   <main class="shell">
     <header class="topbar">
-      <a class="brand" href="#"><img src="/1797803673037.jpg" alt="Ochena Adda" class="site-logo" /><span ​<span class="brand-mark">BD</span>Ochena Adda</a> 
-
-
-
+      <a class="brand" href="#">
+        <img src="/ochena-adda-logo.png" alt="Ochena Adda logo" class="site-logo" />
+        <span class="brand-mark">OA</span>
+        <span>Ochena Adda</span>
+      </a>
       <span class="online"><i></i> Anonymous chat</span>
     </header>
 
@@ -23,25 +24,31 @@
       <div class="eyebrow">A NEW CONNECTION STARTS HERE</div>
       <h1>Two strangers.<br><span>One chat.</span></h1>
       <p>Meet someone new. No profile, no pressure — just a conversation.</p>
-      <label class="consent"><input type="checkbox" id="ageCheck" /> I confirm that I am 18 or older and agree to use chat respectfully.</label>
+      <label class="consent">
+        <input type="checkbox" id="ageCheck" />
+        I confirm that I am 18 or older and agree to use chat respectfully.
+      </label>
       <button class="primary" id="startBtn" disabled>Start chatting <span>→</span></button>
       <p class="small-note">Please don't share passwords, phone numbers, your address, or private information.</p>
     </section>
 
     <section class="chat hidden" id="chat">
       <div class="chat-head">
-        <div><div class="eyebrow">YOUR CONVERSATION</div><strong id="status">Finding a stranger…</strong></div>
+        <div>
+          <div class="eyebrow">YOUR CONVERSATION</div>
+          <strong id="status">Finding a stranger...</strong>
+        </div>
         <span class="anon">ANONYMOUS</span>
       </div>
       <div class="messages" id="messages" aria-live="polite">
         <div class="system-message">Welcome to Ochena Adda. Be kind and stay safe.</div>
       </div>
       <form class="composer" id="messageForm">
-        <input id="messageInput" maxlength="500" placeholder="Write a message…" autocomplete="off" disabled />
+        <input id="messageInput" maxlength="500" placeholder="Write a message..." autocomplete="off" disabled />
         <button type="submit" id="sendBtn" disabled aria-label="Send message">➤</button>
       </form>
       <div class="actions">
-        <button class="secondary" id="nextBtn">Next stranger ↗</button>
+        <button class="secondary" id="nextBtn">Next stranger</button>
         <button class="text-button" id="reportBtn">Report</button>
         <button class="text-button" id="endBtn">End chat</button>
       </div>
